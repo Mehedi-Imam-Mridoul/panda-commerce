@@ -1,0 +1,40 @@
+@font-face { font-family: Poppins; font-weight: 300; font-display: swap; src: url(fonts/poppins-latin-300-normal.woff2) format("woff2"); }
+@font-face { font-family: Poppins; font-weight: 500; font-display: swap; src: url(fonts/poppins-latin-500-normal.woff2) format("woff2"); }
+
+body { font-family: Poppins, sans-serif; font-weight: 500; color: #1f1f1f; }
+.muted { color: #707070; font-weight: 300; }
+.logo { font-size: 2rem; }
+.logo span { color: #ff136f; }
+.search { background: #f8f8f8; border: 0; }
+.cart-btn { border: 1px solid #ddd; white-space: nowrap; }
+.badge { background: #ff136f; }
+
+.hero, .subscribe { background: #feeae9; border-radius: 1.4rem; overflow: hidden; }
+.slide { min-height: 34rem; padding-bottom: 3rem; }
+.slide-title { font-size: 2.4rem; }
+.price { font-size: 2.4rem; color: #ff136f; }
+.slide-img { width: 90%; height: 26rem; object-fit: contain; }
+.carousel-indicators [data-bs-target] { width: 1rem; height: .6rem; border: 0; border-radius: 1rem; background: #fff; }
+.carousel-indicators .active { width: 2.8rem; background: #ff136f; }
+
+.btn-pink, .btn-pink:hover, .btn-pink:active { color: #fff; background: linear-gradient(#ff589b, #ff136f); border: 0; }
+.btn-pink:hover { filter: brightness(.95); }
+
+.category { position: relative; height: 11rem; padding-left: 2rem; border: 0; border-radius: 1.1rem; color: #fff; font-size: 2.6rem; text-align: left; overflow: hidden; }
+.category img { position: absolute; right: 1.5rem; top: 1rem; width: 45%; height: 9rem; object-fit: contain; }
+.watch { background: linear-gradient(105deg, #ff9c35, #ffd019); }
+.bag { background: linear-gradient(#ff589b, #ff136f); }
+.shoes { background: linear-gradient(155deg, #4289ff, #3f07f8); }
+
+.products { background: #f8f8f8; }
+.see-all { color: #ff9d00; }
+.card { border: 0; border-radius: 1.3rem; }
+.card img { height: 15rem; object-fit: contain; }
+.card:hover { box-shadow: 0 10px 25px #0000000d; }
+
+.subscribe .input-group { max-width: 42rem; }
+
+@media (max-width: 767px) {
+  .slide-title, .price { font-size: 1.8rem; }
+  .slide-img { height: 15rem; }
+}
